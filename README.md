@@ -29,7 +29,7 @@ I am an independent application creator transitioning into technology, exploring
 | [RESONANCE](https://github.com/Foxroar/RESONANCE) | Audio-reactive geometry and generative visuals |
 | [Celestial Architecture](https://github.com/Foxroar/CELESTIAL-ARCHITECTURE-APP) | Natal chart visualization and symbolic exploration |
 | [SYNERGY](https://github.com/Foxroar/SYNERGY) | Sacred geometry drawing and education |
-| [CYMATICA](https://github.com/Foxroar/CYMATICA) | Sound and geometric visualization |
+| LOCALS (private development) | Personalized community discovery and independent business exploration |
 
 Projects are at varying stages of development. See individual repositories for implementation details and limitations.
 
