@@ -1,16 +1,44 @@
-## Hi there 👋
+# Eric Fox | FOXROAR
 
-<!--
-**Foxroar/Foxroar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Creative Technologist & AI-Assisted Application Developer
 
-Here are some ideas to get you started:
+*Transforming imagination into interactive software.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Professional portfolio](https://foxroar-professional-portfolio.vercel.app) · [Résumé](https://foxroar-professional-portfolio.vercel.app/resume.html) · [LinkedIn](https://www.linkedin.com/in/eric-fox-182130453) · [Email](mailto:Foxroarstudios@gmail.com)
+
+## About me
+
+I am an independent application creator transitioning into technology, exploring the intersection of artificial intelligence, software development and digital experience design. I use OpenAI Codex to translate ideas into requirements, prototype interfaces and iterate on software. My background in design consultation and customer service informs my user-centered approach.
+
+## Development ecosystem
+
+| Tool | Focus |
+|---|---|
+| OpenAI Codex | AI-assisted coding and troubleshooting |
+| GitHub | Version control and project organization |
+| Vercel | Cloud deployment |
+| Supabase | Developing backend and database skills |
+| HTML, CSS, JavaScript | Web development fundamentals |
+
+## Featured projects
+
+| Project | Focus |
+|---|---|
+| [Professional Portfolio](https://github.com/Foxroar/Foxroar-professional-portfolio) | Responsive website, project filters and case studies |
+| [The Hidden Atlas](https://github.com/Foxroar/the-hidden-atlas) | Historical architecture and geographic exploration |
+| [RESONANCE](https://github.com/Foxroar/RESONANCE) | Audio-reactive geometry and generative visuals |
+| [Celestial Architecture](https://github.com/Foxroar/CELESTIAL-ARCHITECTURE-APP) | Natal chart visualization and symbolic exploration |
+| [SYNERGY](https://github.com/Foxroar/SYNERGY) | Sacred geometry drawing and education |
+| [CYMATICA](https://github.com/Foxroar/CYMATICA) | Sound and geometric visualization |
+
+Projects are at varying stages of development. See individual repositories for implementation details and limitations.
+
+## Development philosophy
+
+Technology should simplify complexity, expand creative possibilities and provide meaningful value. AI-assisted development works best when paired with human creativity, technical understanding, testing and responsible verification.
+
+## Professional opportunities
+
+Open to entry-level technology employment, scoped freelance projects and creative collaborations.
+
+Vero Beach, Florida, USA · [Get in touch](mailto:Foxroarstudios@gmail.com)
